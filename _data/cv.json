@@ -1,152 +1,197 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
+    "name": "Joseph Marsh",
+    "email": "joe.marsh@nottingham.ac.uk",
     "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "website": "https://joesmarsh.github.io",
+    "summary": "Research Fellow at the University of Birmingham. Bayesian inference, stochastic epidemic models, modern slavery, computational statistics.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
-      "countryCode": "US",
+      "city": "Birmingham",
+      "countryCode": "GB",
       "region": ""
     },
     "profiles": [
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
-      },
-      {
-        "network": "ORCID",
-        "username": "",
-        "url": "https://orcid.org/yourorcidurl"
+        "url": "https://scholar.google.com/citations?user=4OlyjiYAAAAJ"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "username": "jmarsh96",
+        "url": "https://github.com/jmarsh96"
       }
     ]
   },
-  "work": [],
-  "education": [
+  "work": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
+      "company": "University of Birmingham",
+      "position": "Research Fellow",
+      "website": "",
+      "startDate": "2025-09-01",
+      "endDate": "",
+      "summary": "School of Mathematics. Developing Bayesian statistical models and methods to tackle modern slavery, working with Dr Rowland Seymour.",
+      "highlights": [
+        "Developed neural posterior estimation techniques for Multiple Systems Estimation (MSE) modelling",
+        "Engineered a Bayesian non-parametric inference framework to analyse Walk Free global prevalence data"
+      ]
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
+      "company": "University of Nottingham",
+      "position": "Senior Commercialisation Manager",
+      "website": "",
+      "startDate": "2024-03-01",
+      "endDate": "2025-08-01",
+      "summary": "School of Mathematical Sciences. Developed Bayesian hierarchical models for analysing lexical decision data.",
+      "highlights": [
+        "Developed novel Bayesian hierarchical models for analysing lexical decision data",
+        "Interdisciplinary research bridging statistics, psychology, and linguistics"
+      ]
     },
     {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
+      "company": "University of Birmingham",
+      "position": "Research Fellow",
+      "website": "",
+      "startDate": "2023-04-01",
+      "endDate": "2024-03-01",
+      "summary": "School of Mathematics. Statistical methodology for neglected tropical disease research.",
+      "highlights": [
+        "Developed statistical methodology to integrate geostatistical prevalence maps with transmission models",
+        "Conducted analysis of the stochastic model TRANSFIL including parameter estimation and sensitivity analysis"
+      ]
+    },
+    {
+      "company": "University of Nottingham",
+      "position": "Quantitative Methods Course Tutor",
+      "website": "",
+      "startDate": "2022-02-01",
+      "endDate": "2023-04-01",
+      "summary": "The Graduate School. Prepared and delivered courses in quantitative methods for graduate students.",
+      "highlights": [
+        "Taught 'Introduction to Quantitative Research Methods' and 'Quantitative Methods for Engineers'",
+        "Developed and updated course materials"
+      ]
     }
   ],
-  "skills": [],
+  "education": [
+    {
+      "institution": "University of Nottingham",
+      "area": "Doctor of Mathematics (PhD)",
+      "studyType": "",
+      "startDate": "2019",
+      "endDate": "2023",
+      "gpa": null,
+      "courses": [
+        "Thesis: Models and methods to integrate epidemiological and whole genome sequence data for effectively analysing infectious disease outbreak data",
+        "Supervisor: Prof Theodore Kypraios"
+      ]
+    },
+    {
+      "institution": "University of Nottingham",
+      "area": "Master of Mathematics (MMath), First class honours",
+      "studyType": "",
+      "startDate": "2015",
+      "endDate": "2019",
+      "gpa": null,
+      "courses": [
+        "Dissertation: An analysis of the Eyam plague outbreak"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "level": "",
+      "keywords": ["R", "C++", "Python", "Julia", "LaTeX", "Git"]
+    }
+  ],
   "languages": [],
-  "interests": [],
+  "interests": [
+    { "name": "Bayesian inference" },
+    { "name": "Stochastic epidemic models" },
+    { "name": "Analysis of infectious disease data" },
+    { "name": "Multiple Systems Estimation" },
+    { "name": "Computational statistics" },
+    { "name": "Markov chain Monte Carlo methodologies" }
+  ],
   "references": [],
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "https://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "name": "Neural Methods for Multiple Systems Estimation Models",
+      "publisher": "arXiv:2601.05859",
+      "releaseDate": "2026-01-01",
+      "website": "https://arxiv.org/abs/2601.05859",
+      "summary": "Marsh, J., Judd, N.A., Chan, L., & Seymour, R.G. (2026). Preprint."
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "https://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "name": "A Reduced Basis Decomposition Approach to Efficient Data Collection in Pairwise Comparison Studies",
+      "publisher": "arXiv:2512.19398",
+      "releaseDate": "2025-12-01",
+      "website": "https://arxiv.org/abs/2512.19398",
+      "summary": "Jiang, J., Marsh, J., & Seymour, R.G. (2025). Preprint."
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "name": "Reproductive success in Thoroughbred broodmares post large colon resection or colopexy",
+      "publisher": "Veterinary Surgery",
+      "releaseDate": "2025-01-01",
+      "website": "",
+      "summary": "Knudsen, A.R., Marsh, J.S., & Pye, J.L. (2025)."
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "https://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "name": "Stratified distributional analysis—a novel perspective on RT distributions",
+      "publisher": "Quarterly Journal of Experimental Psychology, 78(8), 1740-1756",
+      "releaseDate": "2024-08-01",
+      "website": "https://doi.org/10.1177/17470218241288516",
+      "summary": "Thul, R., Marsh, J., Dijkstra, T., & Conklin, K. (2024)."
+    },
+    {
+      "name": "Models and methods to integrate epidemiological and whole genome sequence data for effectively analysing infectious disease outbreak data",
+      "publisher": "PhD Thesis, University of Nottingham",
+      "releaseDate": "2023-01-01",
+      "website": "",
+      "summary": "Marsh, J. (2023)."
     }
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "Postdoc symposium 2023",
+      "event": "University of Birmingham",
+      "date": "2023-06-01",
+      "location": "Birmingham, UK",
+      "description": "Talk given"
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "Bayes Comp 2023",
+      "event": "Bayes Comp 2023",
+      "date": "2023-01-01",
+      "location": "Levi, Finland",
+      "description": "Poster presented"
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
-    },
-    {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
+      "name": "Research student conference 2022",
+      "event": "University of Nottingham",
+      "date": "2022-01-01",
+      "location": "Nottingham, UK",
+      "description": "Talk given"
     }
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
+      "course": "Bayesian Statistical Methods",
+      "institution": "Scottish Graduate School in Social Sciences",
+      "date": "2025-01-01",
+      "role": "Guest lecture / course development",
+      "description": "Developed material and part delivered the course on Bayesian statistical methods."
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
+      "course": "Quantitative Methods Course Tutor",
+      "institution": "The Graduate School, University of Nottingham",
+      "date": "2022-02-01",
+      "role": "Course",
+      "description": "Taught 'Introduction to Quantitative Research Methods' and 'Quantitative Methods for Engineers' to graduate students."
     }
   ],
-  "portfolio": [
-    {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
-    }
-  ]
+  "portfolio": []
 }

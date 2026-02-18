@@ -11,54 +11,55 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Mathematics, University of Nottingham, 2019–2023
+  * Thesis: *Models and methods to integrate epidemiological and whole genome sequence data for effectively analysing infectious disease outbreak data*
+  * Supervisor: Prof Theodore Kypraios
+* MMath (First class honours), University of Nottingham, 2015–2019
+  * Dissertation: *An analysis of the Eyam plague outbreak*
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* September 2025 – present: Research Fellow
+  * School of Mathematics, University of Birmingham
+  * Developed neural posterior estimation techniques to advance Multiple Systems Estimation (MSE) modelling for hidden modern slavery populations
+  * Engineered a Bayesian non-parametric inference framework to analyse Walk Free global prevalence data
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* March 2024 – August 2025: Senior Commercialisation Manager
+  * School of Mathematical Sciences, University of Nottingham
+  * Developed novel Bayesian hierarchical models for analysing lexical decision data
+  * Collaborated on interdisciplinary research bridging statistics, psychology, and linguistics
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* April 2023 – March 2024: Research Fellow
+  * School of Mathematics, University of Birmingham
+  * Developed statistical methodology to integrate geostatistical prevalence maps with transmission models for neglected tropical disease research
+  * Conducted analysis of the stochastic model TRANSFIL including parameter estimation, sensitivity analysis and model assessment
+
+* February 2022 – April 2023: Quantitative Methods Course Tutor
+  * The Graduate School, University of Nottingham
+  * Taught 'Introduction to Quantitative Research Methods' and 'Quantitative Methods for Engineers'
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* R, C++, Python, Julia, LaTeX, Git
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+
 Talks
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
+
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Service and leadership
+
+PhD Supervision
 ======
-* Currently signed in to 43 different slack teams
+* Charlotte Norridge, University of Birmingham, 2024–2028 (current)
